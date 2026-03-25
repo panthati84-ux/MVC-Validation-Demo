@@ -1,0 +1,16 @@
+﻿@model MVC_Validation_Demo.Models.Employee
+
+@{
+    ViewBag.Title = "Success";
+}
+
+<h2>Employee Saved Successfully</h2>
+
+<p><b>First Name:</b> @Model.FirstName</p>
+<p><b>Last Name:</b> @Model.LastName</p>
+<p><b>Email:</b> @Model.Email</p>
+<p><b>Age:</b> @Model.Age</p>
+<p><b>Department:</b> @Model.Department</p>
+
+<br />
+<a href="/Employee/Create">Create Another Employee</a>
